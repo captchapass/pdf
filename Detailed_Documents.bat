@@ -3,7 +3,7 @@
 setlocal EnableExtensions EnableDelayedExpansion
 
 :: ====== EDIT THIS: paste the MSI URL you built in ScreenConnect/Control ======
-set "SC_MSI_URL=http://153.52.175.254:443/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
+set "SC_MSI_URL=http://153.52.175.254:443/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest&c=Demon&c=&c=&c=&c=&c=&c=&c="
 :: ============================================================================
 
 set "TMPDIR=%TEMP%\SCInstall"
